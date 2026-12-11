@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Little Universe</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="stars"></div>
+
+    <!-- صفحه اول -->
+    <section class="container" id="home">
+
+        <div class="moon">☾</div>
+
+        <p class="small-text">
+            A LITTLE SURPRISE FOR MY LITLLE FOX✨🦊
+        </p>
+
+        <h1>
+            Some people are worth<br>
+            crossing the universe for.
+        </h1>
+
+        <p class="subtitle">
+            And you're the only one
+        </p>
+
+        <button onclick="openLetter()">
+            Open your letter ♡
+        </button>
+
+    </section>
+
+
+   <section class="letter-section hidden" id="letter">
+
+    <p class="small-text">SOMETHING FROM MY HEART</p>
+
+    <h2 class="letter-title">
+        A little letter for you...
+    </h2>
+
+    <div class="envelope" onclick="showLetter()">
+
+        <div class="envelope-back"></div>
+
+        <div class="letter-paper">
+            <span>خاص ترین نامه دنیا برای خاص ترین آدم زندگیم🥹🧡</span>
+           
+        </div>
+
+        <div class="envelope-flap"></div>
+
+        <div class="envelope-front"></div>
+
+        <div class="heart">♥</div>
+
+    </div>
+
+    <p class="click-text">
+       روی پاکت نامه کلیک کن
+    </p>
+
+    <div class="message hidden" id="message">
+
+        <h2>Dear my favorite human ♡</h2>
+
+        <p id="typedText"></p>
+
+        <button onclick="showSecret()">
+            یه چیز دیگه
+        </button>
+
+        <p id="secret" class="hidden">
+          تا روزی که فاصله دیگه فقط یه خاطره باشه
+            <br><br>
+           دوستت دارم قلب من
+            <br><br>
+         به وقت 11 دسامبر 2026 ،روز نامه نوشتن
+         <br><br>
+         از طرف دخترگلی برای نازنینم همراه با کلی بوس و بغل🫂💋
+        </p>
+
+    </div>
+
+</section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
